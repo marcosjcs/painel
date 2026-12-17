@@ -12,7 +12,7 @@ Os outros projetos que eu dou de graça têm pedágio. Esse não tem.
 
 Eu vendia esse sistema. Agora ele é bônus: baixa, usa, instala no cliente e cobra pela instalação. Ninguém confere nada na saída.
 
-Se quiser agradecer, segue o **[@mongarde_](https://x.com/mongarde_)** no X e dá uma olhada no **[deidegraca.com.br](https://deidegraca.com.br)**: lá tem os outros projetos e o que eu vendo.
+Se quiser agradecer, segue o **[@mongarde](https://x.com/mongarde)** no X e dá uma olhada no **[deidegraca.com.br](https://deidegraca.com.br)**: lá tem os outros projetos e o que eu vendo.
 
 ---
 
